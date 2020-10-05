@@ -1,12 +1,12 @@
-1.Overview 
-2. Background 
-3. Target user  
-4. Prototype
-5. Testing and feedback
-5.1 Paper
-5.2 xd
-5.3 xd 2
-5.4 code
-6.code description 
-7.future plan
-8. Team work and weekly log
+1.Overview \n
+2. Background \n
+3. Target user  \n
+4. Prototype\n
+5. Testing and feedback\n
+&nbsp;5.1 Paper\n
+&nbsp;5.2 xd\n
+&nbsp;5.3 xd 2\n
+&nbsp;5.4 code\n
+6.code description \n
+7.future plan\n
+8. Team work and weekly log\n
